@@ -1,0 +1,16 @@
+{
+  "name": "malagapark-agent",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Scripts de importación y mantenimiento de datos — Parques Málaga",
+  "scripts": {
+    "import:osm": "tsx execution/import_playgrounds_osm.ts",
+    "enrich:osm": "tsx execution/enrich_imported_playgrounds.ts",
+    "batch:prepare": "tsx execution/prepare_batch.ts"
+  },
+  "devDependencies": {
+    "tsx": "^4.22.3",
+    "@types/node": "^22.0.0",
+    "typescript": "^5.8.3"
+  }
+}
